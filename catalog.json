@@ -1,0 +1,895 @@
+{
+  "v": 1,
+  "shells": {
+    "floors": ["oak-boards", "herringbone", "terrazzo", "concrete", "checker-tile", "tatami"],
+    "trims": ["deco-reeded", "wainscot", "baseboard-only", "none"],
+    "cornices": ["stepped", "simple", "none"],
+    "wallFinishes": ["paint", "fluted-wood", "finger-tile", "plaster"],
+    "looks": ["clean", "keyframe", "golden", "painted", "graphic"],
+    "skyViews": ["skyline", "city", "garden", "coastal", "hills", "image"]
+  },
+  "modes": ["seated", "walk"],
+  "parts": [
+    {
+      "name": "armchair",
+      "kinds": ["armchair"],
+      "category": "seating",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["living", "study", "bedroom", "gallery"],
+      "synonyms": ["chair", "lounge chair", "reading chair"],
+      "summary": "Freestanding 360-degree designer lounge armchair in boucle tub, mid-century Danish timber, and leather sling styles.",
+      "size": { "w": 0.74, "h": 0.78, "d": 0.78 },
+      "lamps": 0,
+      "options": {
+        "style": { "default": "midcentury", "values": ["midcentury", "lounge", "boucle", "sling"] },
+        "fabric": {
+          "default": "sageVelvet",
+          "values": [
+            "boucle",
+            "sageVelvet",
+            "charcoalWool",
+            "blushLinen",
+            "camelLeather",
+            "linen",
+            "oatmeal",
+            "rust",
+            "mustard",
+            "terracotta"
+          ]
+        },
+        "color": { "default": "" },
+        "wood": { "default": "walnut", "values": ["walnut", "oak", "ash", "teak", "ebony"] }
+      },
+      "example": { "id": "armchair-1", "kind": "armchair", "x": 0, "z": 0 }
+    },
+    {
+      "name": "bed",
+      "kinds": ["bed"],
+      "category": "seating",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["bedroom"],
+      "synonyms": ["mattress", "headboard", "queen bed"],
+      "summary": "Freestanding 360-degree architectural bed in single, queen, or king sizes with fluted, upholstered, or solid timber headboard, finished rear back, rounded mattress, layered duvet with folded cuff, throw runner, and angled pillows.",
+      "size": { "w": 1.68, "h": 1.12, "d": 2.16 },
+      "lamps": 0,
+      "options": {
+        "size": { "default": "queen", "values": ["single", "queen", "king"] },
+        "headboard": { "default": "fluted", "values": ["fluted", "upholstered", "timber"] },
+        "wood": { "default": "oak", "values": ["oak", "walnut", "ash", "teak", "ebony"] },
+        "fabric": {
+          "default": "linen",
+          "values": ["linen", "boucle", "oatmeal", "sageVelvet", "blushLinen", "charcoalWool"]
+        },
+        "throw": { "default": "terracotta" },
+        "color": { "default": "#f4f1ea" }
+      },
+      "example": { "id": "bed-1", "kind": "bed", "x": 0, "z": 0 }
+    },
+    {
+      "name": "bookcase",
+      "kinds": ["bookcase"],
+      "category": "furniture",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["study", "living", "gallery"],
+      "synonyms": ["bookshelf", "bookshelves", "shelving"],
+      "resizable": ["w", "h", "d"],
+      "summary": "Freestanding 360-degree architectural library bookcase with fluted pilasters, brass capitals, raised-panel cupboards, gilt frieze, packed spine-atlas books, and sculptural ornaments.",
+      "size": { "w": 1.15, "h": 2.02, "d": 0.36 },
+      "lamps": 0,
+      "options": {
+        "style": { "default": "library", "values": ["library", "modern"] },
+        "wood": { "default": "walnut", "values": ["walnut", "oak", "ash", "teak", "ebony"] },
+        "w": { "default": 1.15, "min": 0.65, "max": 2.2 },
+        "h": { "default": 2.02, "min": 1.1, "max": 2.4 },
+        "d": { "default": 0.36, "min": 0.28, "max": 0.46 },
+        "shelves": { "default": 5, "min": 3, "max": 6 },
+        "cupboards": { "default": true },
+        "backColor": { "default": "" },
+        "seed": { "default": 23 }
+      },
+      "example": {
+        "id": "bookcase1",
+        "kind": "bookcase",
+        "x": -1.4,
+        "z": -1.3,
+        "w": 1.15,
+        "h": 2.02,
+        "d": 0.36,
+        "wood": "walnut",
+        "style": "library"
+      }
+    },
+    {
+      "name": "coffee-table",
+      "kinds": ["coffeeTable"],
+      "category": "tables",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["living", "gallery"],
+      "synonyms": ["low table", "cocktail table", "centre table"],
+      "resizable": ["w", "d", "h"],
+      "summary": "Freestanding 360-degree architectural coffee table in oval, round, or rectangular forms with bevelled stone or timber top, fluted pedestal or dual drum legs, and optional stacked art books.",
+      "size": { "w": 1.24, "h": 0.38, "d": 0.68 },
+      "lamps": 0,
+      "options": {
+        "shape": { "default": "oval", "values": ["oval", "round", "rect"] },
+        "material": {
+          "default": "travertine",
+          "values": ["travertine", "walnut", "oak", "carrara", "terrazzo"]
+        },
+        "books": { "default": true },
+        "w": { "default": 1.24 },
+        "d": { "default": 0.68 },
+        "h": { "default": 0.38 }
+      },
+      "example": { "id": "coffee-table-1", "kind": "coffeeTable", "x": 0, "z": 0 }
+    },
+    {
+      "name": "desk",
+      "kinds": ["desk"],
+      "category": "furniture",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["study", "bedroom"],
+      "synonyms": ["workstation", "writing table", "office desk"],
+      "resizable": ["w", "h", "d"],
+      "summary": "Freestanding 360-degree study desk with chamfered top, tapered legs, drawers, modesty apron, and studio accents.",
+      "size": { "w": 1.4, "h": 0.75, "d": 0.7 },
+      "lamps": 0,
+      "options": {
+        "wood": { "default": "oak", "values": ["oak", "walnut", "ash", "teak"] },
+        "w": { "default": 1.4, "min": 1, "max": 2 },
+        "h": { "default": 0.75, "min": 0.7, "max": 0.82 },
+        "d": { "default": 0.7, "min": 0.55, "max": 0.9 },
+        "accent": { "default": "brass", "values": ["brass", "black"] },
+        "props": { "default": true },
+        "seed": { "default": 31 }
+      },
+      "example": {
+        "id": "desk1",
+        "kind": "desk",
+        "x": 0,
+        "z": -0.8,
+        "w": 1.4,
+        "h": 0.75,
+        "d": 0.7,
+        "wood": "oak"
+      }
+    },
+    {
+      "name": "dining-chair",
+      "kinds": ["diningChair"],
+      "category": "seating",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["dining", "study", "cafe", "gallery"],
+      "synonyms": ["wishbone chair", "bentwood chair", "cafe chair"],
+      "summary": "Freestanding 360-degree ergonomic dining chair in wishbone, bentwood cafe, and Scandinavian upholstered styles with curved backrails and tapered legs.",
+      "size": { "w": 0.54, "h": 0.78, "d": 0.52 },
+      "lamps": 0,
+      "options": {
+        "style": { "default": "wishbone", "values": ["wishbone", "bentwood", "upholstered"] },
+        "wood": { "default": "oak", "values": ["oak", "walnut", "ash", "teak", "ebony"] },
+        "fabric": {
+          "default": "boucle",
+          "values": [
+            "boucle",
+            "linen",
+            "oatmeal",
+            "sageVelvet",
+            "charcoalWool",
+            "blushLinen",
+            "camelLeather",
+            "terracotta"
+          ]
+        },
+        "color": { "default": "" }
+      },
+      "example": { "id": "dining-chair-1", "kind": "diningChair", "x": 0, "z": 0 }
+    },
+    {
+      "name": "dining-table",
+      "kinds": ["diningTable"],
+      "category": "tables",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["dining", "gallery", "study", "cafe"],
+      "synonyms": ["meeting table", "conference table", "work table"],
+      "resizable": ["w", "d", "h"],
+      "summary": "Freestanding 360-degree dining table in rectangular, oval, or round shapes with bevelled timber or stone top and splayed tapered legs or fluted pedestals.",
+      "size": { "w": 1.9, "h": 0.75, "d": 0.95 },
+      "lamps": 0,
+      "options": {
+        "shape": { "default": "rect", "values": ["rect", "oval", "round"] },
+        "wood": { "default": "oak", "values": ["oak", "walnut", "ash", "teak"] },
+        "material": { "default": "", "values": ["", "travertine", "carrara", "terrazzo"] },
+        "w": { "default": 1.9 },
+        "d": { "default": 0.95 },
+        "h": { "default": 0.75 }
+      },
+      "example": { "id": "dining-table-1", "kind": "diningTable", "x": 0, "z": 0 }
+    },
+    {
+      "name": "door",
+      "kinds": ["door"],
+      "category": "architecture",
+      "mount": "wall",
+      "freestanding": false,
+      "rooms": ["study", "living", "dining", "gallery", "bedroom", "cafe"],
+      "synonyms": ["portal", "archway", "entrance"],
+      "resizable": ["w", "h"],
+      "summary": "Hinged architectural door in four styles with architrave frame, hardware, and optional plaque.",
+      "size": { "w": 1.04, "h": 2.12, "d": 0.13 },
+      "lamps": 0,
+      "options": {
+        "style": { "default": "panelled", "values": ["panelled", "arched", "french", "flush"] },
+        "color": { "default": "#2f4a3a" },
+        "frameColor": { "default": "#f4f1ea" },
+        "hardware": { "default": "brass", "values": ["brass", "black", "chrome"] },
+        "plaque": { "default": "" },
+        "w": { "default": 0.96, "min": 0.72, "max": 1.3 },
+        "h": { "default": 2.12, "min": 1.9, "max": 2.45 }
+      },
+      "example": {
+        "id": "door1",
+        "kind": "door",
+        "wall": 2,
+        "along": 1.8,
+        "w": 0.96,
+        "h": 2.12,
+        "style": "panelled",
+        "hot": "door",
+        "to": "studio",
+        "label": "Studio"
+      }
+    },
+    {
+      "name": "drafting-desk",
+      "kinds": ["draftingDesk"],
+      "category": "tables",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["study", "gallery"],
+      "synonyms": ["architect table", "trestle desk", "drawing board"],
+      "resizable": ["w", "h", "d"],
+      "summary": "Architect's drafting table with A-frame trestle legs, tiltable board, pinned drawing sheet, T-square, and side blueprint basket.",
+      "size": { "w": 1.35, "h": 0.92, "d": 0.8 },
+      "lamps": 0,
+      "options": {
+        "w": { "default": 1.35 },
+        "h": { "default": 0.92 },
+        "d": { "default": 0.8 },
+        "tilt": { "default": 14 },
+        "wood": { "default": "oak", "values": ["oak", "walnut", "ash", "teak"] },
+        "legs": { "default": "wood", "values": ["wood", "black"] }
+      },
+      "example": {
+        "id": "studio-desk",
+        "kind": "draftingDesk",
+        "x": 0,
+        "z": 0,
+        "tilt": 14,
+        "wood": "oak"
+      }
+    },
+    {
+      "name": "espresso-machine",
+      "kinds": ["espressoMachine"],
+      "category": "decor",
+      "mount": "surface",
+      "freestanding": true,
+      "rooms": ["cafe", "study", "living"],
+      "synonyms": ["coffee maker", "coffee machine", "barista"],
+      "recipe": true,
+      "summary": "Freestanding 360-degree declarative countertop espresso machine with colour-customisable enamel housing, brass or chrome group head, walnut portafilter handle, articulated steam wand, pressure gauge, cup-warming rail, and vented rear panel.",
+      "size": { "w": 0.34, "h": 0.37, "d": 0.38 },
+      "lamps": 0,
+      "options": {
+        "bodyColor": {
+          "default": "#2e4f3a",
+          "values": ["forest", "sage", "cream", "black", "white", "mustard"]
+        },
+        "metal": { "default": "brass", "values": ["brass", "chrome", "steel", "copper"] },
+        "wood": { "default": "walnut", "values": ["walnut", "oak", "ash", "teak", "ebony"] },
+        "cupColor": {
+          "default": "#efe6d3",
+          "values": ["cream", "white", "terracotta", "sage", "cobalt"]
+        },
+        "secondCupColor": {
+          "default": "#c4622d",
+          "values": ["terracotta", "mustard", "cobalt", "sage", "cream"]
+        }
+      },
+      "example": {
+        "id": "espresso-1",
+        "kind": "espressoMachine",
+        "x": 0.4,
+        "z": -1.4,
+        "y": 0.78,
+        "bodyColor": "sage",
+        "metal": "brass"
+      }
+    },
+    {
+      "name": "floating-shelf",
+      "kinds": ["floatingShelf"],
+      "category": "storage",
+      "mount": "wall",
+      "freestanding": false,
+      "rooms": ["study", "living", "gallery", "bedroom", "cafe"],
+      "synonyms": ["wall shelf", "ledge", "mantel"],
+      "resizable": ["w", "h", "d"],
+      "summary": "Thick architectural floating wall shelf in oak, walnut, or plaster styled with a ceramic vessel, leaning framed art print, and art books.",
+      "size": { "w": 1.1, "h": 0.34, "d": 0.24 },
+      "lamps": 0,
+      "options": {
+        "w": { "default": 1.1 },
+        "h": { "default": 0.34 },
+        "d": { "default": 0.24 },
+        "material": { "default": "oak", "values": ["oak", "walnut", "plaster"] },
+        "props": { "default": "curated", "values": ["curated", "minimal", "none"] }
+      },
+      "example": {
+        "id": "wall-shelf",
+        "kind": "floatingShelf",
+        "wall": 1,
+        "along": 2.4,
+        "y": 1.45,
+        "material": "oak"
+      }
+    },
+    {
+      "name": "floor-mirror",
+      "kinds": ["floorMirror"],
+      "category": "decor",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["bedroom", "living", "gallery"],
+      "synonyms": ["mirror", "arch mirror", "full-length mirror"],
+      "resizable": ["w", "h", "d"],
+      "summary": "Full-length freestanding floor mirror in arch or rectangular silhouette with finished rear backing, angled easel stand, and cel reflection sheen.",
+      "size": { "w": 0.68, "h": 1.78, "d": 0.18 },
+      "lamps": 0,
+      "options": {
+        "w": { "default": 0.68 },
+        "h": { "default": 1.78 },
+        "d": { "default": 0.18 },
+        "shape": { "default": "arch", "values": ["arch", "rect"] },
+        "frame": { "default": "brass", "values": ["brass", "walnut", "black", "oak"] }
+      },
+      "example": {
+        "id": "atelier-mirror",
+        "kind": "floorMirror",
+        "x": 1.2,
+        "z": -0.8,
+        "shape": "arch",
+        "frame": "brass"
+      }
+    },
+    {
+      "name": "gallery-wall",
+      "kinds": ["galleryWall"],
+      "category": "presentation",
+      "mount": "wall",
+      "freestanding": false,
+      "rooms": ["gallery", "living", "study", "dining"],
+      "synonyms": ["art wall", "exhibition wall", "photo wall"],
+      "resizable": ["w", "h", "d"],
+      "summary": "Curated wall frame cluster in grid, salon, or row layout with timber, brass, or black frames, recessed off-white mats, and custom or procedural cel artwork.",
+      "size": { "w": 2.2, "h": 1.25, "d": 0.045 },
+      "lamps": 0,
+      "options": {
+        "w": { "default": 2.2 },
+        "h": { "default": 1.25 },
+        "d": { "default": 0.045 },
+        "layout": { "default": "salon", "values": ["grid", "salon", "row"] },
+        "frame": { "default": "oak", "values": ["oak", "walnut", "brass", "black"] },
+        "items": { "default": [] }
+      },
+      "example": {
+        "id": "living-gallery",
+        "kind": "galleryWall",
+        "wall": 1,
+        "along": 2.5,
+        "y": 1.15,
+        "layout": "salon",
+        "frame": "oak"
+      }
+    },
+    {
+      "name": "glb",
+      "kinds": ["glb"],
+      "category": "custom",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["gallery", "study", "living", "dining", "bedroom", "cafe"],
+      "synonyms": ["3d import", "blender", "sketchup"],
+      "resizable": ["w", "h", "d"],
+      "summary": "Custom binary glTF 2.0 (.glb) 3D model automatically converted to cel-shaded toon materials with ink outlines and normalised room dimensions.",
+      "size": { "w": 0.6, "h": 0.9, "d": 0.6 },
+      "lamps": 0,
+      "options": {
+        "src": { "default": "" },
+        "w": { "default": 0.6, "min": 0.05, "max": 4 },
+        "h": { "default": 0.9, "min": 0.05, "max": 3 },
+        "d": { "default": 0.6, "min": 0.05, "max": 4 },
+        "stretch": { "default": false }
+      },
+      "example": {
+        "id": "custom-sculpture",
+        "kind": "glb",
+        "src": "art/sculpture.glb",
+        "x": 0,
+        "z": 0,
+        "w": 0.5,
+        "h": 0.75,
+        "d": 0.5,
+        "hot": "panel",
+        "label": "Custom Model"
+      }
+    },
+    {
+      "name": "kitchen-island",
+      "kinds": ["kitchenIsland"],
+      "category": "tables",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["cafe", "dining", "living"],
+      "synonyms": ["counter", "bar counter", "prep island"],
+      "resizable": ["w", "h", "d"],
+      "summary": "Freestanding 360-degree architectural kitchen island with waterfall stone countertop, fluted timber cabinetry front and back, recessed toe-kick, bar seating overhang with brass foot rail, and optional brass sink/faucet or sculptural fruit bowl.",
+      "size": { "w": 2.1, "h": 0.9, "d": 0.96 },
+      "lamps": 0,
+      "options": {
+        "material": {
+          "default": "travertine",
+          "values": ["travertine", "carrara", "terrazzo", "slate"]
+        },
+        "wood": { "default": "oak", "values": ["oak", "walnut", "ash", "teak", "ebony"] },
+        "sink": { "default": true },
+        "w": { "default": 2.1 },
+        "h": { "default": 0.9 },
+        "d": { "default": 0.96 }
+      },
+      "example": { "id": "kitchen-island-1", "kind": "kitchenIsland", "x": 0, "z": 0 }
+    },
+    {
+      "name": "lamp",
+      "kinds": ["lamp"],
+      "category": "lighting",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["living", "study", "bedroom", "gallery"],
+      "synonyms": ["floor lamp", "table lamp", "arc lamp"],
+      "resizable": ["h"],
+      "summary": "Sculptural floor or table lamp with weighted stone or brass base, warm glowing shade, and light pool.",
+      "size": { "w": 0.42, "h": 1.58, "d": 0.42 },
+      "lamps": 1,
+      "options": {
+        "style": { "default": "floor", "values": ["floor", "table", "arc"] },
+        "base": { "default": "stone", "values": ["stone", "brass", "black"] },
+        "shade": { "default": "linen", "values": ["linen", "pleated"] },
+        "color": { "default": "#f6e7c8" },
+        "lightColor": { "default": "#ffba66" },
+        "range": { "default": 3.4, "min": 1.2, "max": 6 },
+        "intensity": { "default": 1, "min": 0, "max": 2 },
+        "h": { "default": 1.58, "min": 0.38, "max": 2 }
+      },
+      "example": {
+        "id": "lamp1",
+        "kind": "lamp",
+        "x": -1.2,
+        "z": -1.1,
+        "style": "floor",
+        "base": "stone",
+        "shade": "linen",
+        "lamp": true
+      }
+    },
+    {
+      "name": "moodboard",
+      "kinds": ["moodboard"],
+      "category": "presentation",
+      "mount": "wall",
+      "freestanding": false,
+      "rooms": ["study", "gallery"],
+      "synonyms": ["pinboard", "corkboard", "sample board"],
+      "resizable": ["w", "h", "d"],
+      "summary": "Architectural wall pinboard in cork, linen, or plaster with framed trim, pinned inspiration sketches/images, masking tape corners, and raised tactile material swatch tiles.",
+      "size": { "w": 1.4, "h": 1, "d": 0.05 },
+      "lamps": 0,
+      "options": {
+        "w": { "default": 1.4 },
+        "h": { "default": 1 },
+        "d": { "default": 0.05 },
+        "backing": { "default": "cork", "values": ["cork", "linen", "plaster"] },
+        "frame": { "default": "oak", "values": ["oak", "walnut", "brass", "black"] },
+        "pins": { "default": [] },
+        "swatches": { "default": [] }
+      },
+      "example": {
+        "id": "studio-moodboard",
+        "kind": "moodboard",
+        "wall": 1,
+        "along": 2.2,
+        "y": 1.15,
+        "backing": "cork",
+        "frame": "oak"
+      }
+    },
+    {
+      "name": "mural",
+      "kinds": ["mural"],
+      "category": "decor",
+      "mount": "wall",
+      "freestanding": false,
+      "rooms": ["living", "study", "gallery", "dining", "bedroom"],
+      "synonyms": ["painting", "artwork", "framed print"],
+      "resizable": ["w", "h"],
+      "summary": "Framed wall artwork with stepped mount board and procedural cel painting or custom image.",
+      "size": { "w": 0.9, "h": 1.15, "d": 0.04 },
+      "lamps": 0,
+      "options": {
+        "frame": { "default": "walnut", "values": ["walnut", "oak", "brass", "black", "white"] },
+        "style": {
+          "default": "geometric",
+          "values": ["geometric", "botanical", "landscape", "bauhaus"]
+        },
+        "w": { "default": 0.9, "min": 0.35, "max": 2.4 },
+        "h": { "default": 1.15, "min": 0.35, "max": 1.9 },
+        "mountWidth": { "default": 0.065, "min": 0, "max": 0.14 },
+        "img": { "default": "" },
+        "seed": { "default": 17 }
+      },
+      "example": {
+        "id": "mural1",
+        "kind": "mural",
+        "wall": 1,
+        "along": 1.4,
+        "y": 1.15,
+        "w": 0.9,
+        "h": 1.15,
+        "frame": "walnut",
+        "style": "geometric"
+      }
+    },
+    {
+      "name": "pendant-lamp",
+      "kinds": ["pendantLamp"],
+      "category": "lighting",
+      "mount": "ceiling",
+      "freestanding": true,
+      "rooms": ["dining", "living", "cafe", "gallery", "study"],
+      "synonyms": ["chandelier", "ceiling light", "paper lantern"],
+      "resizable": ["w", "h", "d"],
+      "summary": "Ceiling-suspended pendant light in dome, paper-lantern, linear, or globe styles with auto-sizing cord/rod to ceiling rose and warm downward light pool.",
+      "size": { "w": 0.44, "h": 0.32, "d": 0.44 },
+      "lamps": 1,
+      "options": {
+        "style": { "default": "dome", "values": ["dome", "paper-lantern", "linear", "globe"] },
+        "metal": { "default": "brass", "values": ["brass", "black", "chrome"] },
+        "color": { "default": "" },
+        "w": { "default": 0.44 },
+        "h": { "default": 0.32 },
+        "d": { "default": 0.44 }
+      },
+      "example": {
+        "id": "studio-pendant",
+        "kind": "pendantLamp",
+        "x": 0,
+        "z": 0,
+        "y": 2.25,
+        "style": "dome",
+        "lamp": true
+      }
+    },
+    {
+      "name": "plant",
+      "kinds": ["plant"],
+      "category": "greenery",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["living", "study", "gallery", "dining", "bedroom", "cafe"],
+      "synonyms": ["greenery", "monstera", "olive tree"],
+      "resizable": ["w", "h"],
+      "summary": "Sculpted 360-degree potted house plant with terracotta, ribbed ceramic, stone, or charcoal planter.",
+      "size": { "w": 0.52, "h": 1.05, "d": 0.52 },
+      "lamps": 0,
+      "options": {
+        "species": {
+          "default": "monstera",
+          "values": ["monstera", "fiddle", "rubber", "olive", "palm", "pothos"]
+        },
+        "pot": {
+          "default": "terracotta",
+          "values": ["terracotta", "ceramic", "stone", "charcoal"]
+        },
+        "radial": { "default": true },
+        "w": { "default": 0.52, "min": 0.3, "max": 0.9 },
+        "h": { "default": 1.05, "min": 0.45, "max": 1.8 },
+        "seed": { "default": 42 }
+      },
+      "example": {
+        "id": "plant1",
+        "kind": "plant",
+        "x": 1.2,
+        "z": -1.1,
+        "species": "monstera",
+        "pot": "ceramic",
+        "radial": true
+      }
+    },
+    {
+      "name": "plinth",
+      "kinds": ["plinth"],
+      "category": "presentation",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["gallery", "living", "study"],
+      "synonyms": ["pedestal", "display stand", "sculpture column"],
+      "resizable": ["w", "h", "d"],
+      "summary": "Freestanding gallery display pedestal in travertine, carrara, terrazzo, plaster, or oak with optional brass museum plaque and sculptural top object.",
+      "size": { "w": 0.48, "h": 1.05, "d": 0.48 },
+      "lamps": 0,
+      "options": {
+        "w": { "default": 0.48 },
+        "h": { "default": 1.05 },
+        "d": { "default": 0.48 },
+        "material": {
+          "default": "travertine",
+          "values": ["travertine", "carrara", "terrazzo", "plaster", "oak"]
+        },
+        "topObject": { "default": "vase", "values": ["vase", "arch", "maquette", "none"] },
+        "plaque": { "default": true }
+      },
+      "example": {
+        "id": "gallery-plinth",
+        "kind": "plinth",
+        "x": 0.9,
+        "z": 0.4,
+        "material": "travertine",
+        "topObject": "vase"
+      }
+    },
+    {
+      "name": "rug",
+      "kinds": ["rug"],
+      "category": "decor",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["living", "dining", "bedroom", "study", "gallery"],
+      "synonyms": ["carpet", "kilim", "boucle rug"],
+      "resizable": ["w", "d"],
+      "summary": "Low-profile woven floor rug in five procedural weaves or custom image texture with optional fringes.",
+      "size": { "w": 2.36, "h": 0.006, "d": 1.5 },
+      "lamps": 0,
+      "options": {
+        "style": {
+          "default": "kilim",
+          "values": ["kilim", "jute", "boucle", "striped", "checker"]
+        },
+        "w": { "default": 2.2, "min": 0.8, "max": 4.5 },
+        "d": { "default": 1.5, "min": 0.6, "max": 3.5 },
+        "color": { "default": "#c0703f" },
+        "accent": { "default": "#efe7d6" },
+        "img": { "default": "" },
+        "fringes": { "default": true },
+        "seed": { "default": 11 }
+      },
+      "example": {
+        "id": "rug1",
+        "kind": "rug",
+        "x": 0,
+        "z": 0,
+        "w": 2.2,
+        "d": 1.5,
+        "style": "kilim",
+        "collide": false
+      }
+    },
+    {
+      "name": "showcase",
+      "kinds": ["showcase"],
+      "category": "presentation",
+      "mount": "panel",
+      "freestanding": false,
+      "rooms": ["gallery", "study"],
+      "synonyms": ["case study", "portfolio drawer", "swatch inspector"],
+      "summary": "Interactive interior-design project showcase panel with image gallery, before/after compare slider, clickable colour swatches, specs table, and floorplan lightbox.",
+      "size": { "w": 0.6, "h": 0.8, "d": 0.04 },
+      "lamps": 0,
+      "options": {
+        "showcase": {
+          "default": {
+            "title": "Project Showcase",
+            "kicker": "Interior Design",
+            "lede": "Spatial concept and material palette."
+          }
+        }
+      },
+      "example": {
+        "id": "project-showcase",
+        "kind": "moodboard",
+        "wall": 1,
+        "along": 2.4,
+        "y": 1.15,
+        "hot": "panel",
+        "panelApp": "showcase",
+        "showcase": {
+          "kicker": "Residential Studio",
+          "title": "Sunlit Limestone Loft",
+          "lede": "Warm travertine, pale oak, and boucle upholstery balanced around natural north light.",
+          "swatches": [
+            { "name": "Warm Limewash", "color": "#efe7d6", "finish": "Matte mineral" },
+            { "name": "Honed Travertine", "color": "#d8ccb8", "finish": "Natural stone" }
+          ],
+          "specs": [{ "label": "Area", "value": "84 m²" }, { "label": "Year", "value": "2026" }]
+        }
+      }
+    },
+    {
+      "name": "sideboard",
+      "kinds": ["sideboard"],
+      "category": "storage",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["dining", "living", "gallery", "study"],
+      "synonyms": ["credenza", "buffet", "media console"],
+      "resizable": ["w", "h", "d"],
+      "summary": "Freestanding 360-degree low credenza sideboard with finished architectural back panel, splayed tapered legs, fluted/minimal/cane doors with brass pulls, and optional stone top.",
+      "size": { "w": 1.6, "h": 0.78, "d": 0.44 },
+      "lamps": 0,
+      "options": {
+        "style": { "default": "fluted", "values": ["fluted", "minimal", "cane"] },
+        "wood": { "default": "walnut", "values": ["walnut", "oak", "ash", "teak", "ebony"] },
+        "top": { "default": "", "values": ["", "travertine", "carrara", "terrazzo", "slate"] },
+        "w": { "default": 1.6 },
+        "h": { "default": 0.78 },
+        "d": { "default": 0.44 }
+      },
+      "example": { "id": "sideboard-1", "kind": "sideboard", "x": 0, "z": 0 }
+    },
+    {
+      "name": "sofa",
+      "kinds": ["sofa"],
+      "category": "seating",
+      "mount": "floor",
+      "freestanding": true,
+      "rooms": ["living", "gallery", "study"],
+      "synonyms": ["couch", "settee", "loveseat"],
+      "resizable": ["w", "d", "h"],
+      "summary": "Freestanding 360-degree upholstered sofa in 2-seat, 3-seat, and L-chaise configurations with tapered timber legs, plush cushions, accent pillows, and optional throw drape.",
+      "size": { "w": 2.28, "h": 0.8, "d": 0.92 },
+      "lamps": 0,
+      "options": {
+        "seats": { "default": 3, "values": [2, 3] },
+        "shape": { "default": "straight", "values": ["straight", "l-left", "l-right"] },
+        "fabric": {
+          "default": "boucle",
+          "values": [
+            "boucle",
+            "sageVelvet",
+            "charcoalWool",
+            "blushLinen",
+            "camelLeather",
+            "linen",
+            "oatmeal",
+            "rust",
+            "mustard",
+            "cobalt",
+            "oxblood",
+            "olive",
+            "teal",
+            "terracotta"
+          ]
+        },
+        "color": { "default": "" },
+        "wood": { "default": "walnut", "values": ["walnut", "oak", "ash", "teak", "ebony"] },
+        "legs": {
+          "default": "walnut",
+          "values": ["walnut", "oak", "ash", "teak", "ebony", "brass"]
+        },
+        "cushions": { "default": ["#c0703f", "#6f8b5b"] },
+        "throw": { "default": true },
+        "w": { "default": 2.28 },
+        "d": { "default": 0.92 },
+        "h": { "default": 0.8 }
+      },
+      "example": { "id": "sofa-1", "kind": "sofa", "x": 0, "z": 0 }
+    },
+    {
+      "name": "surfaces",
+      "kinds": ["surfaces"],
+      "category": "presentation",
+      "mount": "panel",
+      "freestanding": false,
+      "rooms": ["study", "gallery", "living"],
+      "synonyms": ["essays", "blog", "bookmarks"],
+      "summary": "White-labelled lazy portfolio panelApp surfaces (CV, Library, Writing, Whiteboard, Projects, Quotes, and Booking connector) reading static rooms/content/*.json and site.connectors.",
+      "size": { "w": 0.56, "h": 0.72, "d": 0.036 },
+      "lamps": 0,
+      "options": { "collection": { "default": "whiteboard" } },
+      "example": {
+        "id": "portfolio-board",
+        "kind": "surfaces",
+        "wall": 1,
+        "along": 2.2,
+        "y": 1.15,
+        "hot": "panel",
+        "panelApp": "whiteboard"
+      }
+    },
+    {
+      "name": "wall-sconce",
+      "kinds": ["wallSconce"],
+      "category": "lighting",
+      "mount": "wall",
+      "freestanding": false,
+      "rooms": ["gallery", "living", "bedroom", "study", "dining", "cafe"],
+      "synonyms": ["sconce", "wall light", "wall lamp"],
+      "resizable": ["w", "h", "d"],
+      "summary": "Wall-mounted architectural sconce in opal globe, pleated shade, or fluted cylinder styles with brass or plaster backplate and warm light pool.",
+      "size": { "w": 0.18, "h": 0.34, "d": 0.22 },
+      "lamps": 1,
+      "options": {
+        "style": { "default": "globe", "values": ["globe", "pleated", "cylinder"] },
+        "finish": { "default": "brass", "values": ["brass", "plaster", "black"] },
+        "w": { "default": 0.18 },
+        "h": { "default": 0.34 },
+        "d": { "default": 0.22 }
+      },
+      "example": {
+        "id": "hall-sconce",
+        "kind": "wallSconce",
+        "wall": 1,
+        "along": 1.4,
+        "y": 1.6,
+        "style": "globe",
+        "finish": "brass",
+        "lamp": true
+      }
+    },
+    {
+      "name": "window",
+      "kinds": ["window"],
+      "category": "architecture",
+      "mount": "wall",
+      "freestanding": false,
+      "rooms": ["study", "living", "dining", "gallery", "bedroom", "cafe"],
+      "synonyms": ["casement", "crittall", "daylight"],
+      "resizable": ["w", "h"],
+      "summary": "Architectural wall window in four frame styles with procedural sky and horizon views.",
+      "size": { "w": 1.25, "h": 1.45, "d": 0.14 },
+      "lamps": 0,
+      "options": {
+        "style": {
+          "default": "casement",
+          "values": ["casement", "crittall", "arched", "full-height"]
+        },
+        "view": {
+          "default": "city",
+          "values": ["city", "garden", "coastal", "hills", "skyline", "image"]
+        },
+        "skyImg": { "default": "" },
+        "frameColor": { "default": "#f4f1ea" },
+        "w": { "default": 1.25, "min": 0.6, "max": 3.2 },
+        "h": { "default": 1.45, "min": 0.7, "max": 2.6 }
+      },
+      "example": {
+        "id": "win1",
+        "kind": "window",
+        "wall": 1,
+        "along": 2,
+        "y": 0.9,
+        "w": 1.25,
+        "h": 1.45,
+        "style": "casement",
+        "view": "city",
+        "sun": true
+      }
+    }
+  ]
+}

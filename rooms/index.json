@@ -1,0 +1,37 @@
+{
+  "entry": "main",
+  "rooms": [
+    {
+      "id": "main",
+      "title": "Studio",
+      "file": "rooms/main.json"
+    },
+    {
+      "id": "gallery",
+      "title": "Design Gallery",
+      "file": "rooms/gallery.json"
+    }
+  ],
+  "site": {
+    "owner": "Alex Morgan",
+    "first": "Alex",
+    "email": "hello@example.com",
+    "title": "Alex Morgan · Studio",
+    "roomName": "Studio",
+    "role": "Spatial & Interior Design Portfolio",
+    "storage": "studio-room",
+    "hosting": "vercel",
+    "door": {
+      "eyebrow": "Interactive 3D Portfolio",
+      "title": "Alex Morgan Studio",
+      "loading": "Opening studio…"
+    }
+  },
+  "location": {
+    "slug": "studio",
+    "name": "Harbourside",
+    "lat": 0,
+    "lon": 0,
+    "tz": "UTC"
+  }
+}

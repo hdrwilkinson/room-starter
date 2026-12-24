@@ -1,0 +1,10 @@
+{
+  "files": {
+    "web/favicon.svg": {
+      "generated": "tools/boot.mjs"
+    },
+    "web/rooms/*-og.jpg": {
+      "generated": "tools/snap.mjs"
+    }
+  }
+}

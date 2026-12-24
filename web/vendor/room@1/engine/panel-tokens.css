@@ -1,0 +1,66 @@
+/* Panel design tokens: ink on paper, cel-shaded palette, and self-hosted font stacks. */
+:root {
+  --ink: #1d2128;
+  --paper: #f8f6f1;
+  --paper-2: #efe7d6;
+  --muted: #666159;
+  --shadow: #1d3c3c;
+  --accent: #e0672a;
+  --line: 2px;
+
+  --font-title: 'Big Shoulders Display', Impact, 'Arial Narrow', sans-serif;
+  --font-body: 'Atkinson Hyperlegible Next', Inter, system-ui, sans-serif;
+  --font-read: Literata, Georgia, serif;
+  --font-hand: Mynerve, cursive;
+  --font-note: 'Covered By Your Grace', cursive;
+
+  --p-walnut: #8a5232;
+  --p-walnut-dark: #5a3420;
+  --p-oak: #b88c5c;
+  --p-brass: #b8913f;
+  --p-steel: #7d8287;
+  --p-black: #2b2724;
+  --p-white: #f4f1ea;
+  --p-cream: #efe7d6;
+  --p-linen: #e9dfcc;
+  --p-green: #34483a;
+  --p-sage: #9cc4a3;
+  --p-terracotta: #c0703f;
+  --p-mustard: #d6a23a;
+  --p-cobalt: #2456a6;
+
+  --accent-default: #e0672a;
+  --accent-showcase: #c0703f;
+  --accent-gallery: #34483a;
+  --accent-window: #6f8b5b;
+  --accent-reading: #8a5232;
+  --accent-note: #d6a23a;
+  --accent-links: #2456a6;
+  --accent-cv: #2b2724;
+
+  --shade-off: 8px;
+  --dot: 6px;
+  --title-size: 56px;
+  --title-tilt: -1.2deg;
+}
+
+[data-loud='quiet'] {
+  --shade-off: 4px;
+  --dot: 0px;
+  --title-size: 42px;
+  --title-tilt: 0deg;
+}
+
+[data-loud='middle'] {
+  --shade-off: 8px;
+  --dot: 6px;
+  --title-size: 56px;
+  --title-tilt: -1.2deg;
+}
+
+[data-loud='loud'] {
+  --shade-off: 12px;
+  --dot: 10px;
+  --title-size: 70px;
+  --title-tilt: -2.4deg;
+}

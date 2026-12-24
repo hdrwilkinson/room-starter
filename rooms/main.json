@@ -1,0 +1,362 @@
+{
+  "id": "main",
+  "title": "Studio",
+  "size": { "w": 6.2, "d": 5.2, "h": 3.2 },
+  "mode": "seated",
+  "eye": 1.15,
+  "neck": 0.35,
+  "startYaw": 0,
+  "startPitch": -3,
+  "look": "golden",
+  "shell": {
+    "floor": "oak-boards",
+    "trim": "wainscot",
+    "panelHeight": 0.95,
+    "trimColor": "#e7dfd0",
+    "skirtingColor": "#d8cebc",
+    "cornice": "stepped",
+    "corniceColor": "#f4f0e6",
+    "ceilingColor": "#f5f1e8"
+  },
+  "walls": {
+    "1": { "name": "North", "color": "#f2ece0", "finish": "plaster" },
+    "2": { "name": "East", "color": "#efe8da", "finish": "paint" },
+    "3": { "name": "South", "color": "#f2ece0", "finish": "paint" },
+    "4": { "name": "West", "color": "#ede5d6", "finish": "paint" }
+  },
+  "objects": [
+    {
+      "id": "studio-window",
+      "kind": "window",
+      "wall": 1,
+      "along": 3.1,
+      "y": 0.98,
+      "w": 1.6,
+      "h": 1.55,
+      "style": "casement",
+      "view": "city",
+      "sun": true,
+      "hot": "panel",
+      "label": "Studio Window",
+      "panel": {
+        "kicker": "Daylight",
+        "title": "North-Facing Studio",
+        "lede": "Live daylight and procedural sky outside the studio window.",
+        "body": [
+          "Swap the window style (casement, crittall, arched, or full-height) and sky view (city, garden, coastal, hills, or a custom photo) directly in rooms/main.json."
+        ]
+      }
+    },
+    {
+      "id": "studio-desk",
+      "kind": "desk",
+      "wall": 1,
+      "along": 3.1,
+      "out": 0.44,
+      "y": 0,
+      "w": 1.45,
+      "h": 0.75,
+      "d": 0.7,
+      "hot": "panel",
+      "label": "Work Desk",
+      "panel": {
+        "kicker": "About",
+        "title": "Welcome to the Studio",
+        "lede": "A white-labelled, static 3D portfolio template built for designers, makers, and creators.",
+        "body": [
+          "Turn around to inspect pieces on every wall, or click the panelled door on the right wall to unlock and walk around the interior design gallery.",
+          "Everything in this site is configured in plain JSON — customise rooms, colours, furniture, and your own artwork straight from your assistant."
+        ],
+        "links": [{ "label": "Email Studio", "url": "mailto:hello@example.com" }]
+      }
+    },
+    {
+      "id": "north-bookcase-left",
+      "kind": "bookcase",
+      "wall": 1,
+      "along": 1.32,
+      "out": 0.26,
+      "y": 0,
+      "w": 1.15,
+      "h": 2.05,
+      "d": 0.36,
+      "style": "library",
+      "wood": "walnut",
+      "headers": [["STUDIES", 0, 0], ["ARCHIVE", 1, 1]]
+    },
+    {
+      "id": "north-sideboard-right",
+      "kind": "sideboard",
+      "wall": 1,
+      "along": 4.8,
+      "out": 0.28,
+      "y": 0,
+      "w": 1.25,
+      "h": 0.78,
+      "d": 0.42,
+      "style": "fluted",
+      "top": "travertine"
+    },
+    {
+      "id": "north-shelf-right",
+      "kind": "floatingShelf",
+      "wall": 1,
+      "along": 4.8,
+      "out": 0.045,
+      "y": 1.52,
+      "w": 1.1,
+      "d": 0.24
+    },
+    {
+      "id": "north-sconce-left",
+      "kind": "wallSconce",
+      "wall": 1,
+      "along": 2.12,
+      "out": 0.045,
+      "y": 1.95,
+      "style": "globe",
+      "lamp": true
+    },
+    {
+      "id": "north-sconce-right",
+      "kind": "wallSconce",
+      "wall": 1,
+      "along": 4.08,
+      "out": 0.045,
+      "y": 1.95,
+      "style": "globe",
+      "lamp": true
+    },
+    {
+      "id": "floor-lamp",
+      "kind": "lamp",
+      "x": 0.88,
+      "z": -1.78,
+      "y": 0,
+      "turn": -95,
+      "style": "arc",
+      "reach": 0.48,
+      "color": "#d63f2a",
+      "lamp": true
+    },
+    {
+      "id": "ne-snake-plant",
+      "kind": "plant",
+      "x": 2.62,
+      "z": -1.78,
+      "y": 0,
+      "w": 0.34,
+      "h": 0.86,
+      "species": "snake",
+      "pot": "stone"
+    },
+    {
+      "id": "door-to-gallery",
+      "kind": "door",
+      "wall": 2,
+      "along": 2.6,
+      "y": 0,
+      "w": 0.92,
+      "h": 2.15,
+      "style": "panelled",
+      "hot": "door",
+      "to": "gallery",
+      "entryPos": [0, 1.45],
+      "entryYaw": 0,
+      "unlockText": "Unlocking Design Gallery…",
+      "label": "Design Gallery"
+    },
+    {
+      "id": "east-moodboard",
+      "kind": "moodboard",
+      "wall": 2,
+      "along": 1.15,
+      "out": 0.045,
+      "y": 1.25,
+      "w": 1.15,
+      "h": 0.85,
+      "backing": "linen",
+      "swatches": [
+        { "name": "Warm Limewash", "color": "#efe7d6" },
+        { "name": "Honed Travertine", "color": "#d8ccb8" },
+        { "name": "Terracotta Clay", "color": "#c0703f" },
+        { "name": "Sage Velvet", "color": "#7a8f7b" }
+      ],
+      "hot": "panel",
+      "front": true,
+      "label": "Material Palette",
+      "panel": {
+        "kicker": "Materials",
+        "title": "Studio Material Pinboard",
+        "lede": "Tactile plaster, travertine, brushed brass, and natural oak tones used across the space.",
+        "body": [
+          "Pin fabric swatches, project photographs, and architectural references directly on any wall."
+        ]
+      }
+    },
+    {
+      "id": "east-plinth",
+      "kind": "plinth",
+      "x": 2.55,
+      "z": 1.25,
+      "y": 0,
+      "material": "travertine",
+      "topObject": "arch"
+    },
+    {
+      "id": "se-fiddle-plant",
+      "kind": "plant",
+      "x": 2.45,
+      "z": 2.02,
+      "y": 0,
+      "species": "fiddle",
+      "pot": "terracotta"
+    },
+    {
+      "id": "south-bookcase",
+      "kind": "bookcase",
+      "wall": 3,
+      "along": 3.1,
+      "out": 0.26,
+      "y": 0,
+      "w": 1.65,
+      "h": 2.05,
+      "d": 0.36,
+      "style": "library",
+      "wood": "walnut",
+      "headers": [["REFERENCE", 0, 0], ["MONOGRAPHS", 1, 2]],
+      "hot": "panel",
+      "label": "Reference Library",
+      "panel": {
+        "kicker": "References",
+        "title": "Material & Architecture Books",
+        "lede": "Selected monographs, material sample binders, and studio reading.",
+        "body": [
+          "Replace this panel with your reading list, CV, or case-study links in rooms/main.json."
+        ]
+      }
+    },
+    {
+      "id": "south-mural-east",
+      "kind": "mural",
+      "wall": 3,
+      "along": 1.48,
+      "out": 0.045,
+      "y": 1.32,
+      "w": 0.95,
+      "h": 0.72,
+      "hot": "panel",
+      "front": true,
+      "label": "Featured Artwork",
+      "panel": {
+        "kicker": "Featured Study",
+        "title": "Light & Proportion Study",
+        "lede": "Upload your own painting, photograph, or architectural render into art/ and reference it with \"img\".",
+        "body": [
+          "The build pipeline automatically generates mobile .small.webp thumbnails and strips photo GPS metadata."
+        ]
+      }
+    },
+    {
+      "id": "south-sofa",
+      "kind": "sofa",
+      "x": 0,
+      "z": 1.15,
+      "y": 0,
+      "turn": 180,
+      "seats": 3,
+      "fabric": "boucle",
+      "cushions": ["#c0703f", "#7a8f7b"],
+      "throw": "#d8ccb8"
+    },
+    {
+      "id": "south-coffee-table",
+      "kind": "coffeeTable",
+      "x": 0,
+      "z": 0.05,
+      "y": 0,
+      "shape": "oval",
+      "material": "travertine"
+    },
+    {
+      "id": "studio-pendant",
+      "kind": "pendantLamp",
+      "x": 0,
+      "z": 0.05,
+      "y": 2.38,
+      "style": "paper-lantern",
+      "lamp": true
+    },
+    {
+      "id": "south-plant-west",
+      "kind": "plant",
+      "x": -1.64,
+      "z": 1.98,
+      "y": 0,
+      "w": 0.44,
+      "h": 0.88,
+      "species": "monstera",
+      "pot": "ceramic"
+    },
+    {
+      "id": "sw-mirror",
+      "kind": "floorMirror",
+      "x": -2.48,
+      "z": 2.12,
+      "y": 0,
+      "turn": 135,
+      "shape": "arch",
+      "frame": "brass"
+    },
+    {
+      "id": "west-gallery-wall",
+      "kind": "galleryWall",
+      "wall": 4,
+      "along": 2.45,
+      "out": 0.045,
+      "y": 1.32,
+      "w": 2.0,
+      "h": 1.12,
+      "layout": "salon",
+      "hot": "panel",
+      "front": true,
+      "label": "Studio Exhibition",
+      "panel": {
+        "kicker": "Selected Work",
+        "title": "Architectural Studies",
+        "lede": "Curated framed drawings and architectural photography hung in salon arrangement.",
+        "body": ["Click any artwork or wall display to zoom smoothly and read project notes."]
+      }
+    },
+    {
+      "id": "west-drafting-desk",
+      "kind": "draftingDesk",
+      "wall": 4,
+      "along": 3.65,
+      "out": 0.52,
+      "y": 0
+    },
+    {
+      "id": "reading-armchair",
+      "kind": "armchair",
+      "x": -1.95,
+      "z": 0.45,
+      "y": 0,
+      "turn": 72,
+      "style": "lounge",
+      "wood": "walnut",
+      "fabric": "charcoalWool"
+    },
+    {
+      "id": "studio-rug",
+      "kind": "rug",
+      "x": 0,
+      "z": 0.45,
+      "y": 0,
+      "w": 3.2,
+      "d": 2.4,
+      "style": "kilim",
+      "collide": false
+    }
+  ]
+}

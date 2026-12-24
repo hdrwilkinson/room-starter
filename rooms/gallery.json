@@ -1,0 +1,386 @@
+{
+  "id": "gallery",
+  "title": "Design Gallery",
+  "size": { "w": 7.2, "d": 6.2, "h": 3.2 },
+  "mode": "walk",
+  "eye": 1.62,
+  "neck": 0.12,
+  "startYaw": 0,
+  "startPitch": -3,
+  "startPos": [0, 1.45],
+  "look": "golden",
+  "shell": {
+    "floor": "herringbone",
+    "trim": "baseboard-only",
+    "skirtingColor": "#efe8dc",
+    "cornice": "simple",
+    "corniceColor": "#f6f2ea",
+    "ceilingColor": "#f7f3eb"
+  },
+  "walls": {
+    "1": { "name": "North", "color": "#f4efe6", "finish": "plaster" },
+    "2": { "name": "East", "color": "#f1ebe0", "finish": "paint" },
+    "3": { "name": "South", "color": "#f4efe6", "finish": "paint" },
+    "4": { "name": "West", "color": "#efe9dc", "finish": "fluted-wood", "finishColor": "#b88c5c" }
+  },
+  "walkBounds": { "minX": -3.45, "maxX": 3.45, "minZ": -2.95, "maxZ": 2.95 },
+  "waypoints": [
+    { "id": "wp-entry", "label": "Entrance", "at": [0, 1.45], "yaw": 0 },
+    { "id": "wp-lounge", "label": "Lounge", "at": [-0.35, 0.45], "yaw": 315 },
+    { "id": "wp-dining", "label": "Meeting Table", "at": [1.35, 0.75], "yaw": 0 },
+    { "id": "wp-gallery", "label": "Gallery Wall", "at": [2.65, -0.2], "yaw": 90 },
+    { "id": "wp-drafting", "label": "Drafting Table", "at": [-1.8, 1.35], "yaw": 270 }
+  ],
+  "objects": [
+    {
+      "id": "gallery-window",
+      "kind": "window",
+      "wall": 1,
+      "along": 1.85,
+      "y": 0.85,
+      "w": 1.7,
+      "h": 1.68,
+      "style": "crittall",
+      "view": "garden",
+      "sun": true
+    },
+    {
+      "id": "concept-moodboard",
+      "kind": "moodboard",
+      "wall": 1,
+      "along": 4.85,
+      "out": 0.03,
+      "y": 1.22,
+      "w": 1.55,
+      "h": 1.05,
+      "backing": "linen",
+      "swatches": [
+        { "name": "Warm Limewash", "color": "#efe7d6", "finish": "Mineral plaster" },
+        { "name": "Honed Travertine", "color": "#d8ccb8", "finish": "Natural stone" },
+        { "name": "Terracotta Clay", "color": "#c0703f", "finish": "Matte ceramic" },
+        { "name": "Sage Velvet", "color": "#7a8f7b", "finish": "Upholstery" }
+      ],
+      "hot": "panel",
+      "front": true,
+      "panelApp": "showcase",
+      "label": "Material Moodboard",
+      "showcase": {
+        "kicker": "Project 01 · Residential Concept",
+        "title": "Sunlit Limestone Loft",
+        "lede": "Tactile limewash, herringbone oak, and curved boucle seating arranged around north garden light.",
+        "swatches": [
+          { "name": "Warm Limewash", "color": "#efe7d6", "finish": "Trowelled mineral" },
+          { "name": "Honed Travertine", "color": "#d8ccb8", "finish": "Unfilled stone" },
+          { "name": "Terracotta Clay", "color": "#c0703f", "finish": "Slip-cast glaze" },
+          { "name": "Sage Velvet", "color": "#7a8f7b", "finish": "Cotton-linen blend" }
+        ],
+        "specs": [
+          { "label": "Floor Area", "value": "88 m²" },
+          { "label": "Typology", "value": "Apartment Refurbishment" },
+          { "label": "Year", "value": "2026" },
+          { "label": "Materials", "value": "Oak, Travertine, Boucle, Brass" }
+        ],
+        "notes": [
+          "Click any material chip above to copy its hex colour directly to your clipboard.",
+          "Add project renders, before/after comparison photos, and an enlarged floorplan image in rooms/gallery.json."
+        ]
+      }
+    },
+    {
+      "id": "north-sideboard",
+      "kind": "sideboard",
+      "wall": 1,
+      "along": 4.85,
+      "out": 0.28,
+      "y": 0,
+      "w": 1.65,
+      "h": 0.78,
+      "d": 0.44,
+      "style": "fluted",
+      "top": "travertine"
+    },
+    {
+      "id": "north-sconce",
+      "kind": "wallSconce",
+      "wall": 1,
+      "along": 3.35,
+      "out": 0.03,
+      "y": 1.98,
+      "style": "globe",
+      "lamp": true
+    },
+    {
+      "id": "nw-olive-tree",
+      "kind": "plant",
+      "x": -3.05,
+      "z": -2.58,
+      "y": 0,
+      "species": "olive",
+      "pot": "stone",
+      "radial": true
+    },
+    {
+      "id": "ne-palm-plant",
+      "kind": "plant",
+      "x": 2.86,
+      "z": -2.34,
+      "y": 0,
+      "species": "palm",
+      "pot": "seagrass",
+      "radial": true
+    },
+    {
+      "id": "east-gallery-wall",
+      "kind": "galleryWall",
+      "wall": 2,
+      "along": 2.6,
+      "out": 0.03,
+      "y": 1.28,
+      "w": 2.15,
+      "h": 1.25,
+      "layout": "salon",
+      "hot": "panel",
+      "front": true,
+      "panelApp": "showcase",
+      "label": "Exhibition Wall",
+      "showcase": {
+        "kicker": "Project 02 · Hospitality",
+        "title": "Botanical Courtyard Cafe",
+        "lede": "Warm fluted timber joinery paired with sage ceramic tiles and arched brass mirrors.",
+        "swatches": [
+          { "name": "Fluted Oak", "color": "#b88c5c", "finish": "Clear oil" },
+          { "name": "Botanical Green", "color": "#34483a", "finish": "Satin lacquer" },
+          { "name": "Brushed Brass", "color": "#b8913f", "finish": "Unlacquered" }
+        ],
+        "specs": [
+          { "label": "Floor Area", "value": "64 m²" },
+          { "label": "Covers", "value": "28 seats" },
+          { "label": "Status", "value": "Concept Design" }
+        ],
+        "notes": [
+          "Curate up to 6 framed renders on this gallery wall with grid, salon, or row layouts."
+        ]
+      }
+    },
+    {
+      "id": "east-sconce-north",
+      "kind": "wallSconce",
+      "wall": 2,
+      "along": 1.15,
+      "out": 0.03,
+      "y": 1.98,
+      "style": "globe",
+      "lamp": true
+    },
+    {
+      "id": "east-bookcase",
+      "kind": "bookcase",
+      "wall": 2,
+      "along": 4.38,
+      "out": 0.25,
+      "y": 0,
+      "w": 1.15,
+      "h": 2.02,
+      "d": 0.36,
+      "style": "library",
+      "wood": "walnut",
+      "headers": [["DESIGN", 0, 0], ["LIBRARY", 1, 1]]
+    },
+    {
+      "id": "sculpture-plinth",
+      "kind": "plinth",
+      "x": 1.55,
+      "z": 1.45,
+      "y": 0,
+      "material": "travertine",
+      "topObject": "arch",
+      "hot": "panel",
+      "label": "Spatial Maquette",
+      "panel": {
+        "kicker": "Scale Model",
+        "title": "Archway Study Maquette",
+        "lede": "Swap this plinth for your own Blender, SketchUp, or Rhino `.glb` export using `kind: \"glb\"`.",
+        "body": [
+          "Custom `.glb` models are automatically converted to cel-shaded toon materials with crisp ink outlines."
+        ]
+      }
+    },
+    {
+      "id": "door-to-main",
+      "kind": "door",
+      "wall": 3,
+      "along": 3.6,
+      "y": 0,
+      "w": 0.92,
+      "h": 2.15,
+      "style": "arched",
+      "hot": "door",
+      "to": "main",
+      "entryYaw": 270,
+      "unlockText": "Returning to Studio…",
+      "label": "Back to Studio"
+    },
+    {
+      "id": "arch-mirror",
+      "kind": "floorMirror",
+      "x": 1.85,
+      "z": 2.6,
+      "y": 0,
+      "turn": -155,
+      "shape": "arch",
+      "frame": "brass"
+    },
+    {
+      "id": "se-monstera-plant",
+      "kind": "plant",
+      "x": 2.82,
+      "z": 2.48,
+      "y": 0,
+      "w": 0.42,
+      "h": 0.88,
+      "species": "monstera",
+      "pot": "terracotta",
+      "radial": true
+    },
+    {
+      "id": "sw-sideboard",
+      "kind": "sideboard",
+      "wall": 3,
+      "along": 6.08,
+      "out": 0.28,
+      "y": 0,
+      "w": 1.3,
+      "h": 0.78,
+      "d": 0.42,
+      "style": "slatted",
+      "top": "oak"
+    },
+    {
+      "id": "sw-mural",
+      "kind": "mural",
+      "wall": 3,
+      "along": 6.08,
+      "out": 0.035,
+      "y": 1.35,
+      "w": 1.05,
+      "h": 0.78
+    },
+    {
+      "id": "studio-drafting-desk",
+      "kind": "draftingDesk",
+      "wall": 4,
+      "along": 1.5,
+      "out": 0.5,
+      "y": 0,
+      "hot": "panel",
+      "label": "Drafting Table",
+      "panel": {
+        "kicker": "Process",
+        "title": "Spatial Planning & Drawings",
+        "lede": "Tap anywhere on the floor or use WASD to walk around the gallery and inspect pieces from 360°.",
+        "body": [
+          "Every walkable room generates a 2D floorplan map that keeps visitors inside bounded open floor and verifies clear aisles, headroom, and door clearance."
+        ]
+      }
+    },
+    {
+      "id": "west-floating-shelf",
+      "kind": "floatingShelf",
+      "wall": 4,
+      "along": 4.25,
+      "out": 0.03,
+      "y": 1.52,
+      "w": 1.25,
+      "d": 0.24
+    },
+    {
+      "id": "lounge-rug",
+      "kind": "rug",
+      "x": -1.25,
+      "z": -0.9,
+      "y": 0,
+      "w": 2.6,
+      "d": 2.1,
+      "style": "boucle",
+      "collide": false
+    },
+    {
+      "id": "lounge-sofa",
+      "kind": "sofa",
+      "x": -1.25,
+      "z": -1.55,
+      "y": 0,
+      "turn": 0,
+      "seats": 3,
+      "fabric": "boucle",
+      "cushions": ["#c0703f", "#7a8f7b"],
+      "throw": "#d8ccb8"
+    },
+    {
+      "id": "lounge-coffee-table",
+      "kind": "coffeeTable",
+      "x": -1.25,
+      "z": -0.42,
+      "y": 0,
+      "shape": "oval",
+      "material": "travertine"
+    },
+    {
+      "id": "lounge-armchair",
+      "kind": "armchair",
+      "x": -2.32,
+      "z": -0.58,
+      "y": 0,
+      "turn": 72,
+      "style": "midcentury",
+      "fabric": "terracotta"
+    },
+    {
+      "id": "lounge-pendant",
+      "kind": "pendantLamp",
+      "x": -1.25,
+      "z": -0.42,
+      "y": 2.38,
+      "style": "paper-lantern",
+      "lamp": true
+    },
+    {
+      "id": "meeting-table",
+      "kind": "diningTable",
+      "x": 1.35,
+      "z": -0.75,
+      "y": 0,
+      "w": 1.35,
+      "d": 0.85,
+      "h": 0.75,
+      "wood": "oak"
+    },
+    {
+      "id": "meeting-chair-north",
+      "kind": "diningChair",
+      "x": 1.35,
+      "z": -1.42,
+      "y": 0,
+      "turn": 0,
+      "wood": "oak"
+    },
+    {
+      "id": "meeting-chair-south",
+      "kind": "diningChair",
+      "x": 1.35,
+      "z": -0.08,
+      "y": 0,
+      "turn": 180,
+      "wood": "oak"
+    },
+    {
+      "id": "meeting-pendant",
+      "kind": "pendantLamp",
+      "x": 1.35,
+      "z": -0.75,
+      "y": 2.38,
+      "style": "brass-dome",
+      "lamp": true
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+See [AGENTS.md](./AGENTS.md) for the complete 5-phase Room Design Studio guide, free hosting choice (Vercel Hobby for non-commercial vs. Cloudflare Pages for commercial), `catalog.json` rules, and GitHub Actions self-correction loop.

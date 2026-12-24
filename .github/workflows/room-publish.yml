@@ -1,0 +1,105 @@
+name: Build, Verify & Publish Room
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+env:
+  ROOM: '@hdrwilkinson/room@0.1.1'
+
+jobs:
+  build-and-verify:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Set up Node 24
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '24'
+
+      - name: Build static web/ site (art thumbnails, vendor, HTML, Vercel + Cloudflare CSP)
+        id: room-build
+        continue-on-error: true
+        run: npx --yes "$ROOM" build .
+
+      - name: Bake deterministic fits for every room
+        id: room-bake
+        if: steps.room-build.outcome == 'success'
+        continue-on-error: true
+        run: |
+          CHROME_FLAGS="--use-angle=swiftshader --enable-unsafe-swiftshader --no-sandbox" \
+            npx --yes "$ROOM" bake .
+
+      - name: Verify every room (3D geometry, 2D floorplan walkability, door clearance)
+        id: room-check
+        continue-on-error: true
+        run: |
+          CHROME_FLAGS="--use-angle=swiftshader --enable-unsafe-swiftshader --no-sandbox" \
+            npx --yes "$ROOM" check . --floorplan --json check-report.json --out previews
+
+      - name: Verify mobile memory peak (phone 450 MB / lite 300 MB) and no-WebGL fallback
+        id: room-perf
+        if: steps.room-check.outcome == 'success'
+        continue-on-error: true
+        run: |
+          CHROME_FLAGS="--use-angle=swiftshader --enable-unsafe-swiftshader --no-sandbox" \
+            npx --yes "$ROOM" perf mem . --starter --json --out perf-mem.json
+          CHROME_FLAGS="--use-angle=swiftshader --enable-unsafe-swiftshader --no-sandbox" \
+            npx --yes "$ROOM" perf no-webgl . --json --out perf-nowebgl.json
+
+      - name: Capture room previews and per-room OG images
+        if: steps.room-check.outcome == 'success'
+        run: |
+          CHROME_FLAGS="--use-angle=swiftshader --enable-unsafe-swiftshader --no-sandbox" \
+            npx --yes "$ROOM" snap . --previews --floorplan --out previews
+
+      - name: Upload preview screenshots and 2D floorplans
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: room-previews
+          path: |
+            previews/
+            check-report.json
+
+      - name: Write the Room Check report to this run's summary page
+        if: always()
+        run: |
+          npx --yes "$ROOM" ci-report check-report.json --mem perf-mem.json --no-webgl perf-nowebgl.json > comment.md
+          cat comment.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Post the Room Check report on the pull request
+        if: github.event_name == 'pull_request' && always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: gh pr comment "$PR_NUMBER" --body-file comment.md
+
+      - name: Fail the run if the build, bake, check, or memory gate failed
+        if: >-
+          steps.room-build.outcome != 'success' || steps.room-bake.outcome != 'success' ||
+          steps.room-check.outcome != 'success' || steps.room-perf.outcome != 'success'
+        run: exit 1
+
+      - name: Commit built web/ files on main
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/
+          if ! git diff --cached --quiet; then
+            git commit -m "build: publish updated room web/"
+            git push
+          fi
